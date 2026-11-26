@@ -1956,12 +1956,17 @@
                                 <path fill="#233649" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z" />
                             </g>
                             <g transform="translate(-3.4, 7.951020408163266)">
+                                <path fill="#41644e" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
+                                <path fill="#41644e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.048979591836735 0,1.0489795918367346 z" />
+                                <path fill="#41644e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.0489795918367346 1.7,2.048979591836735 z" />
+                            </g>
+                            <g transform="translate(-5.1, 8.681632653061225)">
                                 <path fill="#8ee6a5" d="M1.7,2 0,1 1.7,0 3.4,1 z" />
-                                <path fill="#8ee6a5" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.048979591836735 0,1.0489795918367346 z" />
-                                <path fill="#8ee6a5" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.0489795918367346 1.7,2.048979591836735 z" />
+                                <path fill="#8ee6a5" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.3183673469387753 0,1.3183673469387756 z" />
+                                <path fill="#8ee6a5" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.3183673469387756 1.7,2.3183673469387753 z" />
                             </g>
                         </g>
                     </g>
                 </svg>
-            <text x="728" y="112" font-size="11" fill="#96a9bd" text-anchor="start" font-weight="400">CURRENT STREAK</text><text x="728" y="144" font-size="25" fill="#8ee6a5" text-anchor="start" font-weight="600">1 day</text><text x="728" y="194" font-size="11" fill="#96a9bd" text-anchor="start" font-weight="400">BEST STREAK</text><text x="728" y="226" font-size="25" fill="#8ee6a5" text-anchor="start" font-weight="600">10 days</text><text x="728" y="276" font-size="11" fill="#96a9bd" text-anchor="start" font-weight="400">MOST COMMITS / DAY</text><text x="728" y="308" font-size="25" fill="#e8c477" text-anchor="start" font-weight="600">245</text><text x="30" y="379" font-size="11" fill="#96a9bd" text-anchor="start" font-weight="400">ONE YEAR OF BUILDING</text>
+            <text x="728" y="112" font-size="11" fill="#96a9bd" text-anchor="start" font-weight="400">CURRENT STREAK</text><text x="728" y="144" font-size="25" fill="#8ee6a5" text-anchor="start" font-weight="600">2 days</text><text x="728" y="194" font-size="11" fill="#96a9bd" text-anchor="start" font-weight="400">BEST STREAK</text><text x="728" y="226" font-size="25" fill="#8ee6a5" text-anchor="start" font-weight="600">10 days</text><text x="728" y="276" font-size="11" fill="#96a9bd" text-anchor="start" font-weight="400">MOST COMMITS / DAY</text><text x="728" y="308" font-size="25" fill="#e8c477" text-anchor="start" font-weight="600">245</text><text x="30" y="379" font-size="11" fill="#96a9bd" text-anchor="start" font-weight="400">ONE YEAR OF BUILDING</text>
     </svg>
